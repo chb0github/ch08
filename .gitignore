@@ -1,0 +1,33 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# IDE files
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+.vscode/
+*.swp
+*.swo
+
+# Jupyter Notebooks
+.ipynb_checkpoints
+*/.ipynb_checkpoints/*
+
+# Data
+# Since data files are provided and linked in README, we probably want to keep them,
+# but if they were generated we might ignore them. 
+# For now, I'll keep them tracked as they seem to be the source data.
+
+# Python distribution / packaging
+dist/
+build/
+*.egg-info/
